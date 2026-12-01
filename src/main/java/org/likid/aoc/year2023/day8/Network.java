@@ -1,7 +1,7 @@
 package org.likid.aoc.year2023.day8;
 
 import org.apache.commons.lang3.tuple.Pair;
-import org.apache.commons.math3.util.ArithmeticUtils;
+import org.apache.commons.numbers.core.ArithmeticUtils;
 
 import java.util.ArrayList;
 import java.util.List;
